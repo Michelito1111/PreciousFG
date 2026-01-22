@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precious FG - Football Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>⚽ Precious FG</h1>
+    <p>Realistic mobile football game with smooth controls. Play offline and enjoy your football career!</p>
+
+    <img src="banner.jpg" alt="Precious FG Banner" class="banner">
+
+    <br>
+
+    <a href="PreciousFG.apk" download>
+      <button>⬇ Download Game (APK)</button>
+    </a>
+
+    <p class="note">
+      After downloading, go to Settings → Security → Allow “Install unknown apps” to install the APK.
+    </p>
+  </div>
+
+</body>
+</html>body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #0b132b;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  max-width: 500px;
+}
+
+.banner {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  color: white;
+  background: #1f6feb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1752c6;
+}
+
+.note {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 10px;
+}
+preciousFG APK 
